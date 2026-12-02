@@ -32,5 +32,8 @@ review the diff.
 
 ## Reporting
 
-Open a GitHub issue. If it's sensitive, say so in the title and we'll take it
-to email.
+Report a vulnerability privately through GitHub:
+<https://github.com/nixfred/sonomarchy/security/advisories/new> (the repository's
+Security tab, "Report a vulnerability"). Only you and the maintainer can see it.
+
+For anything that is not sensitive, open a normal GitHub issue.

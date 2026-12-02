@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.5.6 - 2026-12-02
+
+Marketplace review (omacom/omarchy-plugin-marketplace#11132) pointed out that
+`sonomarchy.py` adapts pa-dlna code while the distributed `LICENSE` carried only
+this project's notice. MIT requires the upstream notice to travel with the
+adapted code.
+
+- Fixed: **the pa-dlna MIT notice is now part of `LICENSE`.** It reproduces
+  `Copyright (c) 2022 Xavier de Gaye` and the permission text, and names the five
+  functions that mirror upstream (`Track.write_track`, `Track.stop_track`,
+  `HTTPServer.client_connected`, `Track.run`, `Track.shutdown`). The module
+  docstring of `sonomarchy.py` points at it, and the README credit says so.
+- Changed: **private vulnerability reporting is on** for the repository, and
+  `SECURITY.md` names it as the channel for anything sensitive.
+- Unchanged: no behaviour change. The code path is the same as 1.5.5; only the
+  version string moved.
+
 ## 1.5.5 — 2026-09-13
 
 "Sonomarchy can't start: Another Sonomarchy backend is still running after

@@ -14,6 +14,12 @@ workaround for behaviour observed on that hardware, and each one says what was
 seen. Nothing here modifies pa-dlna on disk: a dependency upgrade cannot quietly
 undo a fix.
 
+Third-party code: the functions below whose docstrings say "Mirror" or "Mirrors"
+(Track.write_track, Track.stop_track, HTTPServer.client_connected, Track.run and
+Track.shutdown) are adapted from pa-dlna 1.2, Copyright (c) 2022 Xavier de Gaye,
+MIT License. The upstream copyright and permission notice is reproduced in
+LICENSE and must stay with this file.
+
 --------------------------------------------------------------------------
 FIX 1 - legacy Sonos cannot do HTTP chunked transfer
 --------------------------------------------------------------------------
@@ -121,7 +127,7 @@ from pa_dlna import pa_dlna as _pa_dlna
 from pa_dlna import http_server as _http_server
 from pa_dlna import pulseaudio as _pulseaudio
 
-VERSION = '1.5.5'   # kept equal to manifest.json by the validator
+VERSION = '1.5.6'   # kept equal to manifest.json by the validator
 
 logger = logging.getLogger('sonomarchy')
 

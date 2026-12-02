@@ -186,7 +186,8 @@ rm -rf ~/.local/share/io.github.nixfred.sonomarchy
 ## Credits
 
 - [pa-dlna](https://gitlab.com/xdegaye/pa-dlna) by Xavier de Gaye does the
-  real work.
+  real work. Parts of `sonomarchy.py` adapt its code, so its MIT copyright and
+  permission notice is reproduced in `LICENSE`.
 - [pulseaudio-dlna](https://github.com/masmu/pulseaudio-dlna) documented the
   Sonos Content-Length problem years ago.
 - [OmaSonos](https://github.com/ctl0v0/omasonos) set the pattern for a
